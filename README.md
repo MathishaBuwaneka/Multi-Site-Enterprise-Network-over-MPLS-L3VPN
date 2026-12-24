@@ -144,11 +144,9 @@ A typical inter-site packet crosses the provider core using a transport label an
 
 MPLS L3VPN provides logical customer routing isolation; it does not encrypt traffic. IPsec supplies a separate encryption layer where required. Inter-site routing, firewall policies and IPsec selectors must work together without unintended NAT or routing asymmetry.
 
-For the separate two-site security lab that provides the foundation for this architecture, see [Secure Multi-Site Network Lab](https://github.com/MathishaBuwaneka/secure-multi-site-network-lab).
-
 ## Testing and validation
 
-The following acceptance tests define the completed lab. Retain actual console outputs, packet captures and configuration files as evidence; no performance measurements or pass results are assumed.
+The following acceptance tests define the completed lab. Retain actual console outputs, packet captures and configuration files as evidence.
 
 | Test | Verification command or method | Acceptance criterion |
 |---|---|---|
