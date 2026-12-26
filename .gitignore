@@ -1,0 +1,28 @@
+# IOS and virtual machine images
+*.image
+*.bin
+*.qcow2
+*.img
+*.iso
+*.vmdk
+*.uncompressed
+
+# GNS3 runtime files
+*.log
+*_log.txt
+*_stdout.txt
+*_private-config.cfg
+*.tmp
+*.lock
+
+# Security credentials
+*.key
+*.pem
+*.p12
+*.secrets
+.env
+
+# Editor and OS files
+.vscode/
+Thumbs.db
+.DS_Store
