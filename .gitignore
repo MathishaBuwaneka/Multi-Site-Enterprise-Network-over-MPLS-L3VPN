@@ -26,3 +26,9 @@
 .vscode/
 Thumbs.db
 .DS_Store
+
+# GNS3 temporary files
+*.ghost
+*.image
+*.log
+*.lock
