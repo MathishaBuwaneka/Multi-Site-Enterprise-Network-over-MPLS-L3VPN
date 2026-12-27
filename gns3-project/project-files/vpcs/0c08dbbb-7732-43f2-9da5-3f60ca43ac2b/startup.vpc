@@ -1,2 +1,2 @@
-set pcname PC2
+set pcname PC-A-HQ
 ip 10.10.10.10 10.10.10.1 24
